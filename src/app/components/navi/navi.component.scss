@@ -1,0 +1,13 @@
+.nav-link {
+  color: #bbb;
+
+  &.active {
+    background-color: #0d6efd; // Bootstrap primary
+    color: white;
+    border-radius: 8px;
+  }
+
+  &:hover {
+    color: #fff;
+  }
+}

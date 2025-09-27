@@ -1,0 +1,27 @@
+<nav
+  class="d-flex flex-column p-3 bg-dark text-white vh-100"
+  style="width: 220px"
+>
+  <ul class="nav nav-pills flex-column mb-auto">
+    <li class="nav-item">
+      <a
+        routerLink="/home"
+        routerLinkActive="active"
+        class="nav-link text-white"
+        [routerLinkActiveOptions]="{ exact: true }"
+      >
+        Home
+      </a>
+    </li>
+    <li>
+      <a
+        routerLink="/about"
+        routerLinkActive="active"
+        class="nav-link text-white"
+        [routerLinkActiveOptions]="{ exact: true }"
+      >
+        About
+      </a>
+    </li>
+  </ul>
+</nav>

@@ -26,12 +26,34 @@
           About
         </a>
       </li>
+      <li>
+        <a
+          routerLink="/map"
+          routerLinkActive="active"
+          class="nav-link text-white"
+          [routerLinkActiveOptions]="{ exact: true }"
+        >
+          Map
+        </a>
+      </li>
     </ul>
   </nav>
 
   <!-- Page Content -->
   <div class="flex-grow-1 p-3">
     <app-card></app-card>
+    <ion-card style="max-width: 400px">
+      <ion-card-content>
+        <div class="mb-2">
+          <ion-icon name="navigate-outline"></ion-icon>
+          <strong>Latitude:</strong> {{ lat }}
+        </div>
+        <div>
+          <ion-icon name="locate-outline"></ion-icon>
+          <strong>Longitude:</strong> {{ lng }}
+        </div>
+      </ion-card-content>
+    </ion-card>
     <router-outlet></router-outlet>
   </div>
 </div>

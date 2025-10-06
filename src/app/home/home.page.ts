@@ -1,7 +1,6 @@
-import { Component } from '@angular/core';
+import { Component, OnInit } from '@angular/core';
 import { IonicModule } from '@ionic/angular';
 import { HeaderComponent } from '../components/header/header.component';
-
 import { RouterModule } from '@angular/router';
 import { CardComponent } from '../components/card/card.component';
 
@@ -11,6 +10,8 @@ import { CardComponent } from '../components/card/card.component';
   styleUrls: ['home.page.scss'],
   imports: [IonicModule, HeaderComponent, CardComponent, RouterModule],
 })
-export class HomePage {
+export class HomePage implements OnInit {
   constructor() {}
+
+  ngOnInit() {}
 }

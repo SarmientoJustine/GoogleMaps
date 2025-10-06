@@ -1,0 +1,56 @@
+<app-header [title]="'Map'"></app-header>
+<div class="d-flex">
+  <!-- Sidebar -->
+  <nav
+    class="d-flex flex-column p-3 bg-dark text-white vh-100"
+    style="width: 220px"
+  >
+    <ul class="nav nav-pills flex-column mb-auto">
+      <li class="nav-item">
+        <a
+          routerLink="/home"
+          routerLinkActive="active"
+          class="nav-link text-white"
+          [routerLinkActiveOptions]="{ exact: true }"
+        >
+          Home
+        </a>
+      </li>
+      <li>
+        <a
+          routerLink="/about"
+          routerLinkActive="active"
+          class="nav-link text-white"
+          [routerLinkActiveOptions]="{ exact: true }"
+        >
+          About
+        </a>
+      </li>
+      <li>
+        <a
+          routerLink="/map"
+          routerLinkActive="active"
+          class="nav-link text-white"
+          [routerLinkActiveOptions]="{ exact: true }"
+        >
+          Map
+        </a>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- Page Content -->
+  <div class="flex-grow-1 p-3" style="margin-bottom: 90px">
+    <strong>Latitude:</strong> {{ lat }} &nbsp; <strong>Longitude:</strong> {{
+    lng }}
+    <div id="map-container" style="min-height: 400px"></div>
+    <ion-alert
+      [isOpen]="showAlert"
+      [message]="alertMessage"
+      header="Error"
+      [buttons]="alertButtons"
+      (didDismiss)="showAlert = false"
+    ></ion-alert>
+    <router-outlet></router-outlet>
+  </div>
+</div>

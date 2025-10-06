@@ -5,6 +5,7 @@ import { IonicModule } from '@ionic/angular';
 import { HeaderComponent } from '../components/header/header.component';
 import { CardComponent } from '../components/card/card.component';
 import { RouterModule, RouterOutlet } from '@angular/router';
+import { Map as MapService } from '../services/map';
 
 @Component({
   selector: 'app-about',
@@ -23,7 +24,13 @@ import { RouterModule, RouterOutlet } from '@angular/router';
 })
 export class AboutPage implements OnInit {
   myOwnTitle = signal('Aboutzzz');
-  constructor() {}
+  lat: number = 0;
+  lng: number = 0;
+
+  constructor(private mapService: MapService) {
+    this.lat = this.mapService.getLat();
+    this.lng = this.mapService.getLng();
+  }
 
   ngOnInit() {}
 }
